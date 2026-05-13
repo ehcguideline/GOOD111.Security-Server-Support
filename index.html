@@ -223,6 +223,83 @@
   font-size: 14px;
 }
 
+.login-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  background: rgba(15, 23, 42, 0.96);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 26px;
+  padding: 40px 30px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.45);
+  text-align: center;
+}
+
+.login-logo {
+  font-size: 36px;
+  font-weight: 700;
+  color: #00c8ff;
+  margin-bottom: 8px;
+  letter-spacing: 2px;
+}
+
+.login-subtitle {
+  color: #c3d0e5;
+  margin-bottom: 30px;
+  font-size: 18px;
+}
+
+.login-input {
+  width: 100%;
+  padding: 16px 18px;
+  margin-bottom: 18px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.08);
+  background: rgba(255,255,255,0.04);
+  color: #ffffff;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.login-input:focus {
+  border-color: #00c8ff;
+  box-shadow: 0 0 0 4px rgba(0,200,255,0.12);
+}
+
+.login-btn {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #00b7ff, #0077ff);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+.error-message {
+  display: none;
+  margin-top: 18px;
+  color: #ff7d7d;
+  font-size: 14px;
+}
+
 @media(max-width: 900px) {
   .grid {
     grid-template-columns: 1fr;
@@ -243,96 +320,130 @@
 
   </style>
 </head>
-<body>  <div class="topbar">
-    <div class="logo">good111.bet</div>
-    <div class="status-badge">Security Appeal Under Review</div>
-  </div>  <div class="container"><div class="hero">
-  <h1>Official Security Recovery & Customer Care Portal</h1>
-  <p>
-    This is a fictional demo interface designed for UI/UX showcase purposes. The portal demonstrates a dark-themed professional security support dashboard for account recovery, withdrawal password reset, and temporary transaction restriction review.
-  </p>
+<body>  <div id="loginPage" class="login-wrapper">
+    <div class="login-card">
+      <div class="login-logo">GOOD111</div>
+      <div class="login-subtitle">Login</div><input type="text" id="phone" class="login-input" placeholder="Phone Number" />
+  <input type="password" id="password" class="login-input" placeholder="Password" />
+
+  <button class="login-btn" onclick="loginUser()">Login</button>
+
+  <div id="errorMessage" class="error-message">
+    Invalid phone number or password.
+  </div>
 </div>
 
-<div class="grid">
-
-  <div class="card">
-    <div class="card-title">Account Information</div>
-
-    <div class="info-row">
-      <div class="label">Username</div>
-      <div class="value">01781897884</div>
-    </div>
-
-    <div class="info-row">
-      <div class="label">Password</div>
-      <div class="value">••••••••</div>
-    </div>
-
-    <div class="info-row">
-      <div class="label">Account Status</div>
-      <div class="value">Temporarily Restricted</div>
-    </div>
-
-    <div class="info-row">
-      <div class="label">Appeal ID</div>
-      <div class="value">G111-SR-2026-8845</div>
-    </div>
-
-  </div>
-
-  <div class="card">
-    <div class="card-title">Main Issue Summary</div>
-
-    <div class="issue-box">
-      Transaction Password wrong attempt and reissue also resolve the transaction password.
-    </div>
-
-    <div class="notice">
-      Due to multiple incorrect withdrawal password attempts, your transaction activities have been temporarily suspended for server-side verification and account safety review.
-    </div>
-  </div>
-
+  </div>  <div id="mainPage" style="display:none;"><div class="topbar">
+  <div class="logo">good111.bet</div>
+  <div class="status-badge">Security Appeal Under Review</div>
 </div>
 
-<div class="review-section">
-  <div class="review-card">
+<div class="container">
 
-    <div class="review-header">
-      <h2>Appeal Review Response</h2>
-      <div class="pending">Pending Server Update</div>
-    </div>
+  <div class="hero">
+    <h1>Official Security Recovery & Customer Care Portal</h1>
+    <p>
+      This is a fictional demo interface designed for UI/UX showcase purposes. The portal demonstrates a dark-themed professional security support dashboard for account recovery, withdrawal password reset, and temporary transaction restriction review.
+    </p>
+  </div>
 
-    <div class="review-text">
-      আপনার একাউন্ট এর উত্তোলন পাসওয়ার্ড ৫ বার ভুল দেওয়ার কারণে আপনার একাউন্ট এর সকল কার্যক্রম এবং লেনদেন সাময়িক সময়ের জন্য স্থগিত রাখা হয়েছে। আপনার আপিলকৃত উত্তোলন পাসওয়ার্ড রিসেট ও নতুন পাসওয়ার্ড যুক্ত করার বিষয়টি আমাদের সার্ভারে পাঠানো হয়েছে। আপনার আবেদনের প্রেক্ষিতে উত্তোলন পাসওয়ার্ড রিসেট করে নতুন পাসওয়ার্ড যুক্ত করার বিষয়টি আগামীকাল দুপুর ১২:৩০ মিনিটে সম্পন্ন হবে। উক্ত সময়ের আগে একাউন্ট কার্যবিধি ও লেনদেন সাময়িক স্থগিত থাকবে। স্থগিত থাকার মূল কারণ ৫ বার ভুল পাসওয়ার্ড দিয়ে চেষ্টা করা।
-      <br><br>
-      অনুগ্রহ করে আগামীকাল দুপুর ১২:৩০ মিনিট পর্যন্ত অপেক্ষা করুন। নির্ধারিত সময়ের ভিতর যদি আপনি আবেদন না করতেন তাহলে একাউন্ট টি বন্ধ করে দেওয়া হতো। আপনার আবেদনের ফলে একাউন্ট টি চিরতরে বন্ধ করে দেওয়া হয়নি।
-      <br><br>
-      অনুগ্রহ করে আগামীকাল দুপুর ১২:৩০ মিনিটের পর সার্ভার আপডেট সম্পন্ন হলে একাউন্ট এক্টিভিটি ক্লিয়ারেন্স ক্লেইম করবেন। ধন্যবাদ।
-    </div>
+  <div class="grid">
 
-    <div class="timeline">
+    <div class="card">
+      <div class="card-title">Account Information</div>
 
-      <div class="timeline-box">
-        <h4>Appeal Submitted</h4>
-        <p>Security appeal successfully received and queued for manual review.</p>
+      <div class="info-row">
+        <div class="label">Username</div>
+        <div class="value">01781897884</div>
       </div>
 
-      <div class="timeline-box">
-        <h4>Server Processing</h4>
-        <p>Withdrawal password reset request forwarded to secure recovery server.</p>
+      <div class="info-row">
+        <div class="label">Password</div>
+        <div class="value">••••••••</div>
       </div>
 
-      <div class="timeline-box">
-        <h4>Expected Completion</h4>
-        <p>Tomorrow at 12:30 PM after scheduled security synchronization.</p>
+      <div class="info-row">
+        <div class="label">Account Status</div>
+        <div class="value">Temporarily Restricted</div>
+      </div>
+
+      <div class="info-row">
+        <div class="label">Appeal ID</div>
+        <div class="value">G111-SR-2026-8845</div>
       </div>
 
     </div>
 
+    <div class="card">
+      <div class="card-title">Main Issue Summary</div>
+
+      <div class="issue-box">
+        Transaction Password wrong attempt and reissue also resolve the transaction password.
+      </div>
+
+      <div class="notice">
+        Due to multiple incorrect withdrawal password attempts, your transaction activities have been temporarily suspended for server-side verification and account safety review.
+      </div>
+    </div>
+
   </div>
+
+  <div class="review-section">
+    <div class="review-card">
+
+      <div class="review-header">
+        <h2>Appeal Review Response</h2>
+        <div class="pending">Pending Server Update</div>
+      </div>
+
+      <div class="review-text">
+        আপনার একাউন্ট এর উত্তোলন পাসওয়ার্ড ৫ বার ভুল দেওয়ার কারণে আপনার একাউন্ট এর সকল কার্যক্রম এবং লেনদেন সাময়িক সময়ের জন্য স্থগিত রাখা হয়েছে। আপনার আপিলকৃত উত্তোলন পাসওয়ার্ড রিসেট ও নতুন পাসওয়ার্ড যুক্ত করার বিষয়টি আমাদের সার্ভারে পাঠানো হয়েছে। আপনার আবেদনের প্রেক্ষিতে উত্তোলন পাসওয়ার্ড রিসেট করে নতুন পাসওয়ার্ড যুক্ত করার বিষয়টি আগামীকাল দুপুর ১২:৩০ মিনিটে সম্পন্ন হবে। উক্ত সময়ের আগে একাউন্ট কার্যবিধি ও লেনদেন সাময়িক স্থগিত থাকবে। স্থগিত থাকার মূল কারণ ৫ বার ভুল পাসওয়ার্ড দিয়ে চেষ্টা করা।
+        <br><br>
+        অনুগ্রহ করে আগামীকাল দুপুর ১২:৩০ মিনিট পর্যন্ত অপেক্ষা করুন। নির্ধারিত সময়ের ভিতর যদি আপনি আবেদন না করতেন তাহলে একাউন্ট টি বন্ধ করে দেওয়া হতো। আপনার আবেদনের ফলে একাউন্ট টি চিরতরে বন্ধ করে দেওয়া হয়নি।
+        <br><br>
+        অনুগ্রহ করে আগামীকাল দুপুর ১২:৩০ মিনিটের পর সার্ভার আপডেট সম্পন্ন হলে একাউন্ট এক্টিভিটি ক্লিয়ারেন্স ক্লেইম করবেন। ধন্যবাদ।
+      </div>
+
+      <div class="timeline">
+
+        <div class="timeline-box">
+          <h4>Appeal Submitted</h4>
+          <p>Security appeal successfully received and queued for manual review.</p>
+        </div>
+
+        <div class="timeline-box">
+          <h4>Server Processing</h4>
+          <p>Withdrawal password reset request forwarded to secure recovery server.</p>
+        </div>
+
+        <div class="timeline-box">
+          <h4>Expected Completion</h4>
+          <p>Tomorrow at 12:30 PM after scheduled security synchronization.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
 </div>
 
-  </div>  <div class="footer">
-    © 2026 good111.bet — Demo Security Support Interface | Dark Theme UI Showcase
-  </div></body>
+<div class="footer">
+  © 2026 good111.bet — Demo Security Support Interface | Dark Theme UI Showcase
+</div>
+
+  </div>  <script>
+    function loginUser() {
+      const phone = document.getElementById('phone').value;
+      const password = document.getElementById('password').value;
+      const errorMessage = document.getElementById('errorMessage');
+
+      if (phone === '01781897884' && password === '123456') {
+        document.getElementById('loginPage').style.display = 'none';
+        document.getElementById('mainPage').style.display = 'block';
+      } else {
+        errorMessage.style.display = 'block';
+      }
+    }
+  </script></body>
 </html>
