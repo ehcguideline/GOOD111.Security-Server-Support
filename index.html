@@ -1,4 +1,5 @@
-<!DOCTYPE html><html lang="bn">
+<!DOCTYPE html>
+<html lang="bn">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -9,520 +10,644 @@
       margin: 0;
       padding: 0;
       box-sizing: border-box;
-    }body {
-  font-family: 'Inter', sans-serif;
-  background: #0b0f17;
-  color: #ffffff;
-  min-height: 100vh;
-  overflow-x: hidden;
-  background-image:
-    radial-gradient(circle at top right, rgba(0, 183, 255, 0.15), transparent 30%),
-    radial-gradient(circle at bottom left, rgba(0, 255, 170, 0.08), transparent 35%);
-}
+    }
 
-.topbar {
-  width: 100%;
-  padding: 18px 40px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-bottom: 1px solid rgba(255,255,255,0.08);
-  background: rgba(10, 15, 25, 0.9);
-  backdrop-filter: blur(10px);
-  position: sticky;
-  top: 0;
-  z-index: 100;
-}
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #0b0f17;
+      color: #ffffff;
+      min-height: 100vh;
+      overflow-x: hidden;
+      background-image:
+        radial-gradient(circle at top right, rgba(0, 183, 255, 0.15), transparent 30%),
+        radial-gradient(circle at bottom left, rgba(0, 255, 170, 0.08), transparent 35%);
+    }
 
-.logo {
-  font-size: 24px;
-  font-weight: 700;
-  color: #00b7ff;
-  letter-spacing: 1px;
-}
+    .topbar {
+      width: 100%;
+      padding: 18px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      background: rgba(10, 15, 25, 0.9);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
 
-.status-badge {
-  background: rgba(0, 255, 136, 0.12);
-  color: #00ff99;
-  padding: 10px 18px;
-  border-radius: 999px;
-  font-size: 13px;
-  border: 1px solid rgba(0,255,136,0.25);
-}
+    .logo {
+      font-size: 24px;
+      font-weight: 700;
+      color: #00b7ff;
+      letter-spacing: 1px;
+    }
 
-.container {
-  width: 100%;
-  max-width: 1100px;
-  margin: 50px auto;
-  padding: 0 20px;
-}
+    .status-badge {
+      background: rgba(0, 255, 136, 0.12);
+      color: #00ff99;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      border: 1px solid rgba(0,255,136,0.25);
+    }
 
-.hero {
-  background: linear-gradient(145deg, #111827, #0f172a);
-  border: 1px solid rgba(255,255,255,0.08);
-  border-radius: 24px;
-  padding: 40px;
-  box-shadow: 0 15px 50px rgba(0,0,0,0.35);
-  margin-bottom: 30px;
-}
+    .container {
+      width: 100%;
+      max-width: 1100px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
 
-.hero h1 {
-  font-size: 34px;
-  margin-bottom: 10px;
-}
+    .hero {
+      background: linear-gradient(145deg, #111827, #0f172a);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 24px;
+      padding: 40px;
+      box-shadow: 0 15px 50px rgba(0,0,0,0.35);
+      margin-bottom: 30px;
+    }
 
-.hero p {
-  color: #aab3c5;
-  line-height: 1.7;
-  max-width: 760px;
-}
+    .hero h1 {
+      font-size: 34px;
+      margin-bottom: 10px;
+    }
 
-.grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 24px;
-}
+    .hero p {
+      color: #aab3c5;
+      line-height: 1.7;
+      max-width: 760px;
+    }
 
-.card {
-  background: rgba(15, 23, 42, 0.95);
-  border-radius: 22px;
-  padding: 28px;
-  border: 1px solid rgba(255,255,255,0.08);
-  box-shadow: 0 12px 35px rgba(0,0,0,0.28);
-}
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
 
-.card-title {
-  font-size: 20px;
-  margin-bottom: 22px;
-  color: #00c8ff;
-  font-weight: 600;
-}
+    .card {
+      background: rgba(15, 23, 42, 0.95);
+      border-radius: 22px;
+      padding: 28px;
+      border: 1px solid rgba(255,255,255,0.08);
+      box-shadow: 0 12px 35px rgba(0,0,0,0.28);
+    }
 
-.info-row {
-  display: flex;
-  justify-content: space-between;
-  padding: 16px 0;
-  border-bottom: 1px solid rgba(255,255,255,0.06);
-  gap: 20px;
-}
+    .card-title {
+      font-size: 20px;
+      margin-bottom: 22px;
+      color: #00c8ff;
+      font-weight: 600;
+    }
 
-.info-row:last-child {
-  border-bottom: none;
-}
+    .info-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 16px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      gap: 20px;
+    }
 
-.label {
-  color: #9ba8bd;
-  font-size: 14px;
-  min-width: 130px;
-}
+    .info-row:last-child {
+      border-bottom: none;
+    }
 
-.value {
-  text-align: right;
-  font-size: 15px;
-  font-weight: 500;
-  word-break: break-word;
-}
+    .label {
+      color: #9ba8bd;
+      font-size: 14px;
+      min-width: 130px;
+    }
 
-.issue-box {
-  background: rgba(255, 170, 0, 0.08);
-  border: 1px solid rgba(255, 170, 0, 0.2);
-  border-radius: 16px;
-  padding: 18px;
-  margin-top: 10px;
-  color: #ffd27a;
-  line-height: 1.7;
-  font-size: 14px;
-}
+    .value {
+      text-align: right;
+      font-size: 15px;
+      font-weight: 500;
+      word-break: break-word;
+    }
 
-.review-section {
-  margin-top: 30px;
-}
+    .issue-box {
+      background: rgba(255, 170, 0, 0.08);
+      border: 1px solid rgba(255, 170, 0, 0.2);
+      border-radius: 16px;
+      padding: 18px;
+      margin-top: 10px;
+      color: #ffd27a;
+      line-height: 1.7;
+      font-size: 14px;
+    }
 
-.review-card {
-  background: linear-gradient(145deg, #101826, #0f1320);
-  border-radius: 24px;
-  padding: 32px;
-  border: 1px solid rgba(255,255,255,0.08);
-  box-shadow: 0 15px 45px rgba(0,0,0,0.3);
-}
+    .review-section {
+      margin-top: 30px;
+    }
 
-.review-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 24px;
-  flex-wrap: wrap;
-  gap: 12px;
-}
+    .review-card {
+      background: linear-gradient(145deg, #101826, #0f1320);
+      border-radius: 24px;
+      padding: 32px;
+      border: 1px solid rgba(255,255,255,0.08);
+      box-shadow: 0 15px 45px rgba(0,0,0,0.3);
+    }
 
-.review-header h2 {
-  font-size: 24px;
-  color: #ffffff;
-}
+    .review-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
 
-.pending {
-  background: rgba(255, 174, 0, 0.1);
-  color: #ffbe45;
-  border: 1px solid rgba(255,174,0,0.25);
-  padding: 10px 16px;
-  border-radius: 999px;
-  font-size: 13px;
-  font-weight: 600;
-}
+    .review-header h2 {
+      font-size: 24px;
+      color: #ffffff;
+    }
 
-.review-text {
-  color: #c7d0e0;
-  line-height: 2;
-  font-size: 15px;
-  text-align: justify;
-}
+    .pending {
+      background: rgba(255, 174, 0, 0.1);
+      color: #ffbe45;
+      border: 1px solid rgba(255,174,0,0.25);
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+    }
 
-.timeline {
-  margin-top: 28px;
-  display: flex;
-  gap: 16px;
-  flex-wrap: wrap;
-}
+    .review-text {
+      color: #c7d0e0;
+      line-height: 2;
+      font-size: 15px;
+      text-align: justify;
+    }
 
-.timeline-box {
-  flex: 1;
-  min-width: 220px;
-  background: rgba(255,255,255,0.03);
-  border: 1px solid rgba(255,255,255,0.07);
-  padding: 18px;
-  border-radius: 16px;
-}
+    .timeline {
+      margin-top: 28px;
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
 
-.timeline-box h4 {
-  color: #00c8ff;
-  margin-bottom: 10px;
-  font-size: 14px;
-}
+    .timeline-box {
+      flex: 1;
+      min-width: 220px;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.07);
+      padding: 18px;
+      border-radius: 16px;
+    }
 
-.timeline-box p {
-  color: #d1d7e5;
-  font-size: 14px;
-  line-height: 1.7;
-}
+    .timeline-box h4 {
+      color: #00c8ff;
+      margin-bottom: 10px;
+      font-size: 14px;
+    }
 
-.footer {
-  text-align: center;
-  color: #7d8797;
-  padding: 40px 20px;
-  font-size: 13px;
-}
+    .timeline-box p {
+      color: #d1d7e5;
+      font-size: 14px;
+      line-height: 1.7;
+    }
 
-.notice {
-  margin-top: 30px;
-  background: rgba(0, 183, 255, 0.08);
-  border: 1px solid rgba(0,183,255,0.2);
-  border-radius: 18px;
-  padding: 18px;
-  color: #b8e8ff;
-  line-height: 1.8;
-  font-size: 14px;
-}
+    .footer {
+      text-align: center;
+      color: #7d8797;
+      padding: 40px 20px;
+      font-size: 13px;
+    }
 
-.login-wrapper {
-  width: 100%;
-  min-height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 20px;
-}
+    .notice {
+      margin-top: 30px;
+      background: rgba(0, 183, 255, 0.08);
+      border: 1px solid rgba(0,183,255,0.2);
+      border-radius: 18px;
+      padding: 18px;
+      color: #b8e8ff;
+      line-height: 1.8;
+      font-size: 14px;
+    }
 
-.login-card {
-  width: 100%;
-  max-width: 420px;
-  background: rgba(15, 23, 42, 0.96);
-  border: 1px solid rgba(255,255,255,0.08);
-  border-radius: 26px;
-  padding: 40px 30px;
-  box-shadow: 0 20px 60px rgba(0,0,0,0.45);
-  text-align: center;
-}
+    .login-wrapper {
+      width: 100%;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
 
-.login-logo {
-  font-size: 36px;
-  font-weight: 700;
-  color: #00c8ff;
-  margin-bottom: 8px;
-  letter-spacing: 2px;
-}
+    .login-card {
+      width: 100%;
+      max-width: 420px;
+      background: rgba(15, 23, 42, 0.96);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 26px;
+      padding: 40px 30px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.45);
+      text-align: center;
+    }
 
-.login-subtitle {
-  color: #c3d0e5;
-  margin-bottom: 30px;
-  font-size: 18px;
-}
+    .login-logo {
+      font-size: 36px;
+      font-weight: 700;
+      color: #00c8ff;
+      margin-bottom: 8px;
+      letter-spacing: 2px;
+    }
 
-.login-input {
-  width: 100%;
-  padding: 16px 18px;
-  margin-bottom: 18px;
-  border-radius: 14px;
-  border: 1px solid rgba(255,255,255,0.08);
-  background: rgba(255,255,255,0.04);
-  color: #ffffff;
-  font-size: 15px;
-  outline: none;
-  transition: 0.3s ease;
-}
+    .login-subtitle {
+      color: #c3d0e5;
+      margin-bottom: 30px;
+      font-size: 18px;
+    }
 
-.login-input:focus {
-  border-color: #00c8ff;
-  box-shadow: 0 0 0 4px rgba(0,200,255,0.12);
-}
+    .login-input {
+      width: 100%;
+      padding: 16px 18px;
+      margin-bottom: 18px;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,0.08);
+      background: rgba(255,255,255,0.04);
+      color: #ffffff;
+      font-size: 15px;
+      outline: none;
+      transition: 0.3s ease;
+    }
 
-.login-btn {
-  width: 100%;
-  padding: 16px;
-  border: none;
-  border-radius: 14px;
-  background: linear-gradient(135deg, #00b7ff, #0077ff);
-  color: white;
-  font-size: 16px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: 0.3s ease;
-}
+    .login-input:focus {
+      border-color: #00c8ff;
+      box-shadow: 0 0 0 4px rgba(0,200,255,0.12);
+    }
 
-.login-btn:hover {
-  transform: translateY(-2px);
-  opacity: 0.95;
-}
+    .login-btn {
+      width: 100%;
+      padding: 16px;
+      border: none;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #00b7ff, #0077ff);
+      color: white;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
 
-.error-message {
-  display: none;
-  margin-top: 18px;
-  color: #ff7d7d;
-  font-size: 14px;
-}
+    .login-btn:hover {
+      transform: translateY(-2px);
+      opacity: 0.95;
+    }
 
-@media(max-width: 900px) {
-  .grid {
-    grid-template-columns: 1fr;
-  }
+    .error-message {
+      display: none;
+      margin-top: 18px;
+      color: #ff7d7d;
+      font-size: 14px;
+    }
 
-  .hero {
-    padding: 28px;
-  }
+    @media(max-width: 900px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
 
-  .hero h1 {
-    font-size: 28px;
-  }
+      .hero {
+        padding: 28px;
+      }
 
-  .review-card {
-    padding: 24px;
-  }
-}
+      .hero h1 {
+        font-size: 28px;
+      }
 
+      .review-card {
+        padding: 24px;
+      }
+    }
   </style>
 </head>
-<body>  <div id="loginPage" class="login-wrapper">
+<body>
+
+  <div id="loginPage" class="login-wrapper">
     <div class="login-card">
       <div class="login-logo">GOOD111</div>
-      <div class="login-subtitle">Login</div><input type="text" id="phone" class="login-input" placeholder="Phone Number" />
-  <input type="password" id="password" class="login-input" placeholder="Password" />
+      <div class="login-subtitle">Login</div>
 
-  <button class="login-btn" onclick="loginUser()">Login</button>
+      <input type="text" id="phone" class="login-input" placeholder="Phone Number" />
+      <input type="password" id="password" class="login-input" placeholder="Password" />
 
-  <div id="errorMessage" class="error-message">
-    Invalid phone number or password.
-  </div>
-</div>
+      <button class="login-btn" onclick="loginUser()">Login</button>
 
-  </div>  <div id="mainPage" style="display:none;"><div id="dashboardPage">
-
-<div class="topbar">
-  <div class="logo">good111.bet</div>
-  <div class="status-badge">Security Appeal Under Review</div>
-</div>
-
-<div class="container">
-
-  <div class="hero">
-    <h1>Official Security Recovery & Customer Care Portal</h1>
-    <p>
-      This is a fictional demo interface designed for UI/UX showcase purposes. The portal demonstrates a dark-themed professional security support dashboard for account recovery, withdrawal password reset, and temporary transaction restriction review.
-    </p>
+      <div id="errorMessage" class="error-message">
+        Invalid phone number or password.
+      </div>
+    </div>
   </div>
 
-  <div class="grid">
+  <div id="mainPage" style="display:none;">
 
-    <div class="card">
-      <div class="card-title">Account Information</div>
+    <div id="dashboardPage">
 
-      <div class="info-row">
-        <div class="label">Username</div>
-        <div class="value">01781897884</div>
+    <div class="topbar">
+      <div class="logo">good111.bet</div>
+      <div class="status-badge">Security Appeal Under Review</div>
+    </div>
+
+    <div class="container">
+
+      <div class="hero">
+        <h1>Official Security Recovery & Customer Care Portal</h1>
+        <p>
+          This is a fictional demo interface designed for UI/UX showcase purposes. The portal demonstrates a dark-themed professional security support dashboard for account recovery, withdrawal password reset, and temporary transaction restriction review.
+        </p>
       </div>
 
-      <div class="info-row">
-        <div class="label">Password</div>
-        <div class="value">••••••••</div>
+      <div class="grid">
+
+        <div class="card">
+          <div class="card-title">Account Information</div>
+
+          <div class="info-row">
+            <div class="label">Username</div>
+            <div class="value">01781897884</div>
+          </div>
+
+          <div class="info-row">
+            <div class="label">Password</div>
+            <div class="value">••••••••</div>
+          </div>
+
+          <div class="info-row">
+            <div class="label">Account Status</div>
+            <div class="value">Temporarily Restricted</div>
+          </div>
+
+          <div class="info-row">
+            <div class="label">Appeal ID</div>
+            <div class="value">G111-SR-2026-8845</div>
+          </div>
+
+        </div>
+
+        <div class="card">
+          <div class="card-title">Main Issue Summary</div>
+
+          <div class="issue-box">
+            Transaction Password wrong attempt and reissue also resolve the transaction password.
+          </div>
+
+          <div class="notice">
+            Due to multiple incorrect withdrawal password attempts, your transaction activities have been temporarily suspended for server-side verification and account safety review.
+          </div>
+        </div>
+
       </div>
 
-      <div class="info-row">
-        <div class="label">Account Status</div>
-        <div class="value">Temporarily Restricted</div>
-      </div>
+      <div class="review-section">
+        <div class="review-card">
 
-      <div class="info-row">
-        <div class="label">Appeal ID</div>
-        <div class="value">G111-SR-2026-8845</div>
+          <div class="review-header">
+            <h2>Appeal Review Response</h2>
+            <div class="pending" style="background: rgba(0,255,136,0.12); color:#00ff99; border:1px solid rgba(0,255,136,0.25);">Issue Resolved Successfully</div>
+          </div>
+
+          <div class="review-text">
+            আপনার আপিল এবং নিরাপত্তা যাচাইকরণ সফলভাবে সম্পন্ন হয়েছে। পূর্বে ৫ বার ভুল উত্তোলন পাসওয়ার্ড প্রদান করার কারণে আপনার একাউন্ট এর লেনদেন এবং কার্যক্রম সাময়িকভাবে স্থগিত রাখা হয়েছিল। নির্ধারিত সময় অনুযায়ী আজ দুপুর ১২:৩০ মিনিটে আমাদের সার্ভার টিম সফলভাবে আপনার উত্তোলন পাসওয়ার্ড রিসেট ও নতুন নিরাপত্তা যাচাইকরণ সম্পন্ন করেছে।
+            <br><br>
+            বর্তমানে আপনার একাউন্ট পুনরায় সক্রিয় করা হয়েছে এবং ট্রানজেকশন কার্যক্রম পুনরুদ্ধার করা হয়েছে। আপনার আপিলের কারণে একাউন্ট টি স্থায়ীভাবে বন্ধ করা হয়নি এবং নিরাপত্তা সীমাবদ্ধতা সম্পূর্ণরূপে অপসারণ করা হয়েছে।
+            <br><br>
+            অনুগ্রহ করে লগিন করার পর নতুন উত্তোলন পাসওয়ার্ড ব্যবহার করে একাউন্ট এক্টিভিটি ক্লিয়ারেন্স সম্পন্ন করুন। ভবিষ্যতে নিরাপত্তার স্বার্থে ধারাবাহিক ভুল পাসওয়ার্ড প্রদান থেকে বিরত থাকার অনুরোধ করা হচ্ছে। ধন্যবাদ।
+          </div>
+
+          <div class="timeline">
+
+            <div class="timeline-box">
+              <h4>Appeal Submitted</h4>
+              <p>Security appeal successfully received and queued for manual review.</p>
+            </div>
+
+            <div class="timeline-box">
+              <h4>Server Verification Completed</h4>
+              <p>Withdrawal password reset and account verification successfully processed.</p>
+            </div>
+
+            <div class="timeline-box">
+              <h4>Account Reactivated</h4>
+              <p>All account restrictions removed and transaction system restored successfully.</p>
+            </div>
+
+          </div>
+
+        </div>
       </div>
 
     </div>
 
-    <div class="card">
-      <div class="card-title">Main Issue Summary</div>
-
-      <div class="issue-box">
-        Transaction Password wrong attempt and reissue also resolve the transaction password.
-      </div>
-
-      <div class="notice">
-        Due to multiple incorrect withdrawal password attempts, your transaction activities have been temporarily suspended for server-side verification and account safety review.
-      </div>
-    </div>
-
-  </div>
-
-  <div class="review-section">
-    <div class="review-card">
-
-      <div class="review-header">
-        <h2>Appeal Review Response</h2>
-        <div class="pending" style="background: rgba(0,255,136,0.12); color:#00ff99; border:1px solid rgba(0,255,136,0.25);">Issue Resolved Successfully</div>
-      </div>
-
-      <div class="review-text">
-        আপনার আপিল এবং নিরাপত্তা যাচাইকরণ সফলভাবে সম্পন্ন হয়েছে। পূর্বে ৫ বার ভুল উত্তোলন পাসওয়ার্ড প্রদান করার কারণে আপনার একাউন্ট এর লেনদেন এবং কার্যক্রম সাময়িকভাবে স্থগিত রাখা হয়েছিল। নির্ধারিত সময় অনুযায়ী আজ দুপুর ১২:৩০ মিনিটে আমাদের সার্ভার টিম সফলভাবে আপনার উত্তোলন পাসওয়ার্ড রিসেট ও নতুন নিরাপত্তা যাচাইকরণ সম্পন্ন করেছে।
-        <br><br>
-        বর্তমানে আপনার একাউন্ট পুনরায় সক্রিয় করা হয়েছে এবং ট্রানজেকশন কার্যক্রম পুনরুদ্ধার করা হয়েছে। আপনার আপিলের কারণে একাউন্ট টি স্থায়ীভাবে বন্ধ করা হয়নি এবং নিরাপত্তা সীমাবদ্ধতা সম্পূর্ণরূপে অপসারণ করা হয়েছে।
-        <br><br>
-        অনুগ্রহ করে লগিন করার পর নতুন উত্তোলন পাসওয়ার্ড ব্যবহার করে একাউন্ট এক্টিভিটি ক্লিয়ারেন্স সম্পন্ন করুন। ভবিষ্যতে নিরাপত্তার স্বার্থে ধারাবাহিক ভুল পাসওয়ার্ড প্রদান থেকে বিরত থাকার অনুরোধ করা হচ্ছে। ধন্যবাদ।
-      </div>
-
-      <div class="timeline">
-
-        <div class="timeline-box">
-          <h4>Appeal Submitted</h4>
-          <p>Security appeal successfully received and queued for manual review.</p>
-        </div>
-
-        <div class="timeline-box">
-          <h4>Server Verification Completed</h4>
-          <p>Withdrawal password reset and account verification successfully processed.</p>
-        </div>
-
-        <div class="timeline-box">
-          <h4>Account Reactivated</h4>
-          <p>All account restrictions removed and transaction system restored successfully.</p>
-        </div>
-
-      </div>
-
-    </div>
-  </div>
-
-</div>
-
-<div style="margin-top:35px; text-align:center;">
-    <button onclick="showReviewPage()" style="padding:16px 30px; border:none; border-radius:18px; background:linear-gradient(135deg,#00b7ff,#0066ff); color:#fff; font-size:16px; font-weight:600; cursor:pointer; box-shadow:0 10px 30px rgba(0,119,255,0.25);">
-      Review Check & Account Update
-    </button>
-  </div>
-
-</div>
-
-<div id="reviewUpdatePage" style="display:none;">
-
-  <div class="container">
-
-    <div class="hero" style="background:linear-gradient(145deg,#0d1422,#111b2f); border:1px solid rgba(0,255,170,0.12);">
-      <h1 style="background:linear-gradient(90deg,#00ffaa,#00b7ff); -webkit-background-clip:text; -webkit-text-fill-color:transparent;">Account Recovery Review Completed</h1>
-      <p style="font-size:15px; color:#d5deef;">
-        Your account security review has been finalized by the verification server. System protection has been removed and the account is now eligible for reactivation through final identity confirmation.
-      </p>
-    </div>
-
-    <div class="review-card" style="margin-top:25px; background:linear-gradient(145deg,#111827,#0c1220); border:1px solid rgba(0,255,170,0.1);">
-
-      <div class="review-header">
-        <h2 style="font-size:28px;">Final Review Update</h2>
-        <div class="pending" style="background:rgba(0,255,136,0.12); color:#00ff99; border:1px solid rgba(0,255,136,0.25);">
-          Account Eligible For Reactivation
-        </div>
-      </div>
-
-      <div class="review-text" style="font-size:16px; line-height:2.1; color:#dce5f5;">
-        আপনার একাউন্ট এর উপর পরিচালিত নিরাপত্তা রিভিউ এবং সার্ভার যাচাইকরণ সফলভাবে সম্পন্ন হয়েছে। পূর্ববর্তী উত্তোলন পাসওয়ার্ড সংক্রান্ত সীমাবদ্ধতা অপসারণ করা হয়েছে এবং সিস্টেম পুনরায় আপনার একাউন্ট টি সক্রিয় করার সিদ্ধান্ত গ্রহণ করেছে।
-        <br><br>
-        বর্তমানে আপনার একাউন্ট পুনরুদ্ধার অবস্থায় রয়েছে। নিরাপত্তাজনিত কারণে একাউন্ট সম্পূর্ণরূপে পুনরায় সচল করার পূর্বে ব্যবহারকারীকে যাচাইকরণ প্রক্রিয়ার মাধ্যমে সঠিক তথ্য নিশ্চিত করতে হবে। যাচাইকরণ সম্পন্ন হওয়ার পর একাউন্ট এর ট্রানজেকশন কার্যক্রম পুনরায় স্বাভাবিক করা হবে।
-        <br><br>
-        এছাড়াও লেনদেন এবং উত্তোলন সুবিধা পুনরুদ্ধারের জন্য একাউন্ট এর বাজি স্লিপ আপডেট সম্পন্ন করা প্রয়োজন। সিস্টেম আপডেটের পর একাউন্ট কার্যক্রম স্বাভাবিক অবস্থায় ফিরে আসবে এবং পূর্বের সীমাবদ্ধতা সম্পূর্ণরূপে অপসারণ করা হবে।
-        <br><br>
-        অনুগ্রহ করে নিরাপত্তা যাচাইকরণ সম্পন্ন না হওয়া পর্যন্ত আপনার একাউন্ট তথ্য গোপন রাখুন এবং শুধুমাত্র অফিসিয়াল সাপোর্ট নির্দেশনা অনুসরণ করুন। ধন্যবাদ।
-      </div>
-
-      <div class="timeline" style="margin-top:35px;">
-
-        <div class="timeline-box" style="background:rgba(0,255,170,0.04); border:1px solid rgba(0,255,170,0.08);">
-          <h4 style="font-size:15px;">Security Review</h4>
-          <p>Advanced verification and withdrawal password inspection completed successfully.</p>
-        </div>
-
-        <div class="timeline-box" style="background:rgba(0,183,255,0.05); border:1px solid rgba(0,183,255,0.08);">
-          <h4 style="font-size:15px;">Reactivation Approval</h4>
-          <p>The system has approved the account for secure reactivation process.</p>
-        </div>
-
-        <div class="timeline-box" style="background:rgba(255,170,0,0.05); border:1px solid rgba(255,170,0,0.08);">
-          <h4 style="font-size:15px;">Bet Slip Update</h4>
-          <p>Account transaction normalization requires updated betting slip verification.</p>
-        </div>
-
-      </div>
-
-      <div style="margin-top:35px; padding:22px; border-radius:20px; background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.08);">
-        <div style="font-size:18px; font-weight:600; margin-bottom:14px; color:#ffffff;">Verification Status</div>
-
-        <div style="display:flex; justify-content:space-between; padding:14px 0; border-bottom:1px solid rgba(255,255,255,0.06); color:#d4deef;">
-          <span>Server Review</span>
-          <span style="color:#00ff99;">Completed</span>
-        </div>
-
-        <div style="display:flex; justify-content:space-between; padding:14px 0; border-bottom:1px solid rgba(255,255,255,0.06); color:#d4deef;">
-          <span>Account Restriction</span>
-          <span style="color:#00ff99;">Removed</span>
-        </div>
-
-        <div style="display:flex; justify-content:space-between; padding:14px 0; color:#d4deef;">
-          <span>Final Verification</span>
-          <span style="color:#ffbe45;">Pending User Confirmation</span>
-        </div>
-      </div>
-
-      <div style="margin-top:35px; text-align:center;">
-        <button onclick="backToDashboard()" style="padding:15px 28px; border:none; border-radius:18px; background:rgba(255,255,255,0.06); color:#ffffff; font-size:15px; cursor:pointer; border:1px solid rgba(255,255,255,0.08);">
-          Back To Dashboard
+    <div style="margin-top:35px; text-align:center;">
+        <button onclick="showReviewPage()" style="padding:16px 30px; border:none; border-radius:18px; background:linear-gradient(135deg,#00b7ff,#0066ff); color:#fff; font-size:16px; font-weight:600; cursor:pointer; box-shadow:0 10px 30px rgba(0,119,255,0.25);">
+          Review Check & Account Update
         </button>
       </div>
 
     </div>
 
+    <div id="reviewUpdatePage" style="display:none;">
+
+      <div class="container">
+
+        <div class="hero" style="background:linear-gradient(145deg,#0d1422,#111b2f); border:1px solid rgba(0,255,170,0.12);">
+          <h1 style="background:linear-gradient(90deg,#00ffaa,#00b7ff); -webkit-background-clip:text; -webkit-text-fill-color:transparent;">Account Recovery Review Completed</h1>
+          <p style="font-size:15px; color:#d5deef;">
+            Your account security review has been finalized by the verification server. System protection has been removed and the account is now eligible for reactivation through final identity confirmation.
+          </p>
+        </div>
+
+        <div class="review-card" style="margin-top:25px; background:linear-gradient(145deg,#111827,#0c1220); border:1px solid rgba(0,255,170,0.1);">
+
+          <div class="review-header">
+            <h2 style="font-size:28px;">Final Review Update</h2>
+            <div class="pending" style="background:rgba(0,255,136,0.12); color:#00ff99; border:1px solid rgba(0,255,136,0.25);">
+              Account Eligible For Reactivation
+            </div>
+          </div>
+
+          <div class="review-text" style="font-size:16px; line-height:2.1; color:#dce5f5;">
+            আপনার একাউন্ট এর উপর পরিচালিত নিরাপত্তা রিভিউ এবং সার্ভার যাচাইকরণ সফলভাবে সম্পন্ন হয়েছে। পূর্ববর্তী উত্তোলন পাসওয়ার্ড সংক্রান্ত সীমাবদ্ধতা অপসারণ করা হয়েছে এবং সিস্টেম পুনরায় আপনার একাউন্ট টি সক্রিয় করার সিদ্ধান্ত গ্রহণ করেছে।
+            <br><br>
+            বর্তমানে আপনার একাউন্ট পুনরুদ্ধার অবস্থায় রয়েছে। নিরাপত্তাজনিত কারণে একাউন্ট সম্পূর্ণরূপে পুনরায় সচল করার পূর্বে ব্যবহারকারীকে যাচাইকরণ প্রক্রিয়ার মাধ্যমে সঠিক তথ্য নিশ্চিত করতে হবে। যাচাইকরণ সম্পন্ন হওয়ার পর একাউন্ট এর ট্রানজেকশন কার্যক্রম পুনরায় স্বাভাবিক করা হবে।
+            <br><br>
+            এছাড়াও লেনদেন এবং উত্তোলন সুবিধা পুনরুদ্ধারের জন্য একাউন্ট এর বাজি স্লিপ আপডেট সম্পন্ন করা প্রয়োজন। সিস্টেম আপডেটের পর একাউন্ট কার্যক্রম স্বাভাবিক অবস্থায় ফিরে আসবে এবং পূর্বের সীমাবদ্ধতা সম্পূর্ণরূপে অপসারণ করা হবে।
+            <br><br>
+            অনুগ্রহ করে নিরাপত্তা যাচাইকরণ সম্পন্ন না হওয়া পর্যন্ত আপনার একাউন্ট তথ্য গোপন রাখুন এবং শুধুমাত্র অফিসিয়াল সাপোর্ট নির্দেশনা অনুসরণ করুন। ধন্যবাদ।
+          </div>
+
+          <div class="timeline" style="margin-top:35px;">
+
+            <div class="timeline-box" style="background:rgba(0,255,170,0.04); border:1px solid rgba(0,255,170,0.08);">
+              <h4 style="font-size:15px;">Security Review</h4>
+              <p>Advanced verification and withdrawal password inspection completed successfully.</p>
+            </div>
+
+            <div class="timeline-box" style="background:rgba(0,183,255,0.05); border:1px solid rgba(0,183,255,0.08);">
+              <h4 style="font-size:15px;">Reactivation Approval</h4>
+              <p>The system has approved the account for secure reactivation process.</p>
+            </div>
+
+            <div class="timeline-box" style="background:rgba(255,170,0,0.05); border:1px solid rgba(255,170,0,0.08);">
+              <h4 style="font-size:15px;">Bet Slip Update</h4>
+              <p>Account transaction normalization requires updated betting slip verification.</p>
+            </div>
+
+          </div>
+
+          <div style="margin-top:35px; padding:22px; border-radius:20px; background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.08);">
+            <div style="font-size:18px; font-weight:600; margin-bottom:14px; color:#ffffff;">Verification Status</div>
+
+            <div style="display:flex; justify-content:space-between; padding:14px 0; border-bottom:1px solid rgba(255,255,255,0.06); color:#d4deef;">
+              <span>Server Review</span>
+              <span style="color:#00ff99;">Completed</span>
+            </div>
+
+            <div style="display:flex; justify-content:space-between; padding:14px 0; border-bottom:1px solid rgba(255,255,255,0.06); color:#d4deef;">
+              <span>Account Restriction</span>
+              <span style="color:#00ff99;">Removed</span>
+            </div>
+
+            <div style="display:flex; justify-content:space-between; padding:14px 0; color:#d4deef;">
+              <span>Final Verification</span>
+              <span style="color:#ffbe45;">Pending User Confirmation</span>
+            </div>
+          </div>
+
+          <div style="margin-top:35px; text-align:center; display:flex; justify-content:center; gap:16px; flex-wrap:wrap;">
+            <button onclick="showVerificationPortal()" style="padding:15px 28px; border:none; border-radius:18px; background:linear-gradient(135deg,#00ffaa,#00b7ff); color:#08111f; font-size:15px; font-weight:700; cursor:pointer; box-shadow:0 10px 30px rgba(0,255,170,0.18);">
+              Account Verification & Demo Bet Slip Upgrade
+            </button>
+
+            <button onclick="backToDashboard()" style="padding:15px 28px; border:none; border-radius:18px; background:rgba(255,255,255,0.06); color:#ffffff; font-size:15px; cursor:pointer; border:1px solid rgba(255,255,255,0.08);">
+              Back To Dashboard
+            </button> style="padding:15px 28px; border:none; border-radius:18px; background:rgba(255,255,255,0.06); color:#ffffff; font-size:15px; cursor:pointer; border:1px solid rgba(255,255,255,0.08);">
+              Back To Dashboard
+            </button>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <div id="verificationPortal" style="display:none;">
+
+      <div class="container">
+
+        <div class="hero" style="background:linear-gradient(145deg,#101827,#111f35);">
+          <h1 style="color:#00ffaa;">GOOD111.bet</h1>
+          <p style="font-size:18px; color:#dbe6f8; margin-top:10px;">
+            একাউন্ট এর তথ্য দিয়ে ভেরিফিকেশন সম্পন্ন করুন
+          </p>
+        </div>
+
+        <div class="review-card" style="margin-top:25px;">
+
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:18px;">
+            <input class="login-input" placeholder="একাউন্ট এর ইউজারনেম" />
+            <input class="login-input" placeholder="পুরাতন লগিন পাসওয়ার্ড" />
+            <input class="login-input" placeholder="একাউন্ট এর নাম্বার" />
+            <input class="login-input" placeholder="একাউন্ট এর নাম" />
+            <input class="login-input" placeholder="পুরাতন উত্তোলন পাসওয়ার্ড" />
+            <input class="login-input" placeholder="বিকাশ ওয়ালেট নাম্বার" />
+            <input class="login-input" placeholder="সর্বশেষ ডিপোজিট এর এমাউন্ট" />
+            <input class="login-input" placeholder="সর্বশেষ ডিপোজিট ট্রানজেকশন আইডি" />
+          </div>
+
+          <div style="margin-top:35px; padding:25px; border-radius:20px; background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.07);">
+            <h2 style="font-size:24px; margin-bottom:20px; color:#ffffff;">একাউন্ট এর ডেমো বাজি স্লিপ আপডেট করার নিয়মাবলি</h2>
+
+            <ul style="padding-left:22px; color:#d5dff0; line-height:2.1; font-size:15px;">
+              <li>একাউন্ট এর ইউজারনেম প্রদান করতে হবে।</li>
+              <li>একাউন্ট এর নাম্বার নিশ্চিত করতে হবে।</li>
+              <li>একাউন্ট এর নাম সঠিকভাবে প্রদান করতে হবে।</li>
+              <li>ডেমো সিস্টেমে ভার্চুয়াল verification amount ব্যবহার করে example bet slip upgrade সম্পন্ন করতে হবে।</li>
+              <li>একাউন্ট এর নতুন লগিন পাসওয়ার্ড এবং নতুন transaction password সেট করতে হবে।</li>
+            </ul>
+          </div>
+
+          <div style="margin-top:35px; text-align:center;">
+            <button onclick="showDepositPage()" style="padding:16px 32px; border:none; border-radius:18px; background:linear-gradient(135deg,#00b7ff,#0066ff); color:#fff; font-size:16px; font-weight:600; cursor:pointer;">
+              Deposit Verification
+            </button>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <div id="depositPortal" style="display:none;">
+
+      <div class="container">
+
+        <div class="hero" style="background:linear-gradient(145deg,#111827,#101b30); border:1px solid rgba(0,183,255,0.12);">
+          <h1 style="color:#00c8ff;">GOOD111.bet Demo Deposit Verification</h1>
+          <p style="margin-top:12px; color:#d6e1f0;">
+            This is a payment verification Process
+          </p>
+        </div>
+
+        <div class="review-card" style="margin-top:25px;">
+
+          <div style="padding:24px; border-radius:22px; background:rgba(0,183,255,0.05); border:1px solid rgba(0,183,255,0.08); text-align:center;">
+            <div style="font-size:18px; color:#cfe6ff; margin-bottom:12px;">Demo Wallet Number</div>
+            <div style="font-size:32px; font-weight:700; color:#00ffaa; letter-spacing:2px;">01937785626</div>
+            <div style="margin-top:10px; color:#9cb7d8;">Demo Cash Out Interface</div>
+          </div>
+
+          <div style="margin-top:30px; display:grid; gap:18px;">
+            <input class="login-input" placeholder="যেই নাম্বার থেকে demo cash out করা হয়েছে" />
+            <input class="login-input" placeholder="Demo transaction ID প্রদান করুন" />
+          </div>
+
+          <div style="margin-top:28px; text-align:center;">
+            <button onclick="handleDemoSubmit()" style="padding:15px 30px; border:none; border-radius:18px; background:linear-gradient(135deg,#00ffaa,#00b7ff); color:#08111f; font-size:16px; font-weight:700; cursor:pointer;">
+              Submit Verification
+            </button>
+          </div>
+
+          <div style="margin-top:25px; text-align:center;">
+            <button onclick="backToVerification()" style="padding:14px 28px; border:none; border-radius:16px; background:rgba(255,255,255,0.05); color:#fff; border:1px solid rgba(255,255,255,0.08); cursor:pointer;">
+              Back To Verification Portal
+            </button>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="footer">
+      © 2026 good111.bet — Demo Security Support Interface | Dark Theme UI Showcase
+    </div>
+
   </div>
 
-</div>
+  <script>
+    function showVerificationPortal() {
+      document.getElementById('reviewUpdatePage').style.display = 'none';
+      document.getElementById('verificationPortal').style.display = 'block';
+      window.scrollTo(0,0);
+    }
 
-<div class="footer">
-  © 2026 good111.bet — Demo Security Support Interface | Dark Theme UI Showcase
-</div>
+    function showDepositPage() {
+      document.getElementById('verificationPortal').style.display = 'none';
+      document.getElementById('depositPortal').style.display = 'block';
+      window.scrollTo(0,0);
+    }
 
-  </div>  <script>
+    function backToVerification() {
+      document.getElementById('depositPortal').style.display = 'none';
+      document.getElementById('verificationPortal').style.display = 'block';
+      window.scrollTo(0,0);
+    }
+
     function showReviewPage() {
       document.getElementById('dashboardPage').style.display = 'none';
       document.getElementById('reviewUpdatePage').style.display = 'block';
@@ -547,5 +672,53 @@
         errorMessage.style.display = 'block';
       }
     }
-  </script></body>
+  </script>
+
+
+  <!-- Demo Popup Modal -->
+  <div id="demoModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.75); backdrop-filter:blur(8px); justify-content:center; align-items:center; z-index:9999;">
+    <div id="modalBox" style="background:#0f172a; padding:30px; border-radius:20px; width:90%; max-width:420px; text-align:center; border:1px solid rgba(255,255,255,0.08); color:#fff;">
+      <div id="modalText" style="font-size:16px; line-height:1.8;"></div>
+    </div>
+  </div>
+
+  <script>
+    function showModal(text) {
+      const modal = document.getElementById('demoModal');
+      const modalText = document.getElementById('modalText');
+      modalText.innerHTML = text;
+      modal.style.display = 'flex';
+    }
+
+    function hideModal() {
+      document.getElementById('demoModal').style.display = 'none';
+    }
+
+    function handleDemoSubmit() {
+      // Step 1: processing 5s
+      showModal('Processing your verification request...');
+
+      setTimeout(() => {
+        // Step 2: success message 3s
+        showModal('আপনার একাউন্ট ভেরিফিকেশন সম্পন্ন হয়েছে অনুগ্রহ করে কিছুক্ষণ অপেক্ষা করুন নতুন পাসওয়ার্ড রিসেট করে প্রদান করা হবে');
+
+        setTimeout(() => {
+          // Step 3: success + redirect
+          showModal('Submission Successful ✔');
+
+          setTimeout(() => {
+            hideModal();
+            document.getElementById('depositPortal').style.display = 'none';
+            document.getElementById('verificationPortal').style.display = 'none';
+            document.getElementById('reviewUpdatePage').style.display = 'none';
+            document.getElementById('dashboardPage').style.display = 'block';
+            window.scrollTo(0,0);
+          }, 1500);
+
+        }, 3000);
+
+      }, 5000);
+    }
+  </script>
+</body>
 </html>
