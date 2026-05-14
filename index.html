@@ -333,7 +333,9 @@
   </div>
 </div>
 
-  </div>  <div id="mainPage" style="display:none;"><div class="topbar">
+  </div>  <div id="mainPage" style="display:none;"><div id="dashboardPage">
+
+<div class="topbar">
   <div class="logo">good111.bet</div>
   <div class="status-badge">Security Appeal Under Review</div>
 </div>
@@ -393,15 +395,15 @@
 
       <div class="review-header">
         <h2>Appeal Review Response</h2>
-        <div class="pending">Pending Server Update</div>
+        <div class="pending" style="background: rgba(0,255,136,0.12); color:#00ff99; border:1px solid rgba(0,255,136,0.25);">Issue Resolved Successfully</div>
       </div>
 
       <div class="review-text">
-        আপনার একাউন্ট এর উত্তোলন পাসওয়ার্ড ৫ বার ভুল দেওয়ার কারণে আপনার একাউন্ট এর সকল কার্যক্রম এবং লেনদেন সাময়িক সময়ের জন্য স্থগিত রাখা হয়েছে। আপনার আপিলকৃত উত্তোলন পাসওয়ার্ড রিসেট ও নতুন পাসওয়ার্ড যুক্ত করার বিষয়টি আমাদের সার্ভারে পাঠানো হয়েছে। আপনার আবেদনের প্রেক্ষিতে উত্তোলন পাসওয়ার্ড রিসেট করে নতুন পাসওয়ার্ড যুক্ত করার বিষয়টি আগামীকাল দুপুর ১২:৩০ মিনিটে সম্পন্ন হবে। উক্ত সময়ের আগে একাউন্ট কার্যবিধি ও লেনদেন সাময়িক স্থগিত থাকবে। স্থগিত থাকার মূল কারণ ৫ বার ভুল পাসওয়ার্ড দিয়ে চেষ্টা করা।
+        আপনার আপিল এবং নিরাপত্তা যাচাইকরণ সফলভাবে সম্পন্ন হয়েছে। পূর্বে ৫ বার ভুল উত্তোলন পাসওয়ার্ড প্রদান করার কারণে আপনার একাউন্ট এর লেনদেন এবং কার্যক্রম সাময়িকভাবে স্থগিত রাখা হয়েছিল। নির্ধারিত সময় অনুযায়ী আজ দুপুর ১২:৩০ মিনিটে আমাদের সার্ভার টিম সফলভাবে আপনার উত্তোলন পাসওয়ার্ড রিসেট ও নতুন নিরাপত্তা যাচাইকরণ সম্পন্ন করেছে।
         <br><br>
-        অনুগ্রহ করে আগামীকাল দুপুর ১২:৩০ মিনিট পর্যন্ত অপেক্ষা করুন। নির্ধারিত সময়ের ভিতর যদি আপনি আবেদন না করতেন তাহলে একাউন্ট টি বন্ধ করে দেওয়া হতো। আপনার আবেদনের ফলে একাউন্ট টি চিরতরে বন্ধ করে দেওয়া হয়নি।
+        বর্তমানে আপনার একাউন্ট পুনরায় সক্রিয় করা হয়েছে এবং ট্রানজেকশন কার্যক্রম পুনরুদ্ধার করা হয়েছে। আপনার আপিলের কারণে একাউন্ট টি স্থায়ীভাবে বন্ধ করা হয়নি এবং নিরাপত্তা সীমাবদ্ধতা সম্পূর্ণরূপে অপসারণ করা হয়েছে।
         <br><br>
-        অনুগ্রহ করে আগামীকাল দুপুর ১২:৩০ মিনিটের পর সার্ভার আপডেট সম্পন্ন হলে একাউন্ট এক্টিভিটি ক্লিয়ারেন্স ক্লেইম করবেন। ধন্যবাদ।
+        অনুগ্রহ করে লগিন করার পর নতুন উত্তোলন পাসওয়ার্ড ব্যবহার করে একাউন্ট এক্টিভিটি ক্লিয়ারেন্স সম্পন্ন করুন। ভবিষ্যতে নিরাপত্তার স্বার্থে ধারাবাহিক ভুল পাসওয়ার্ড প্রদান থেকে বিরত থাকার অনুরোধ করা হচ্ছে। ধন্যবাদ।
       </div>
 
       <div class="timeline">
@@ -412,13 +414,13 @@
         </div>
 
         <div class="timeline-box">
-          <h4>Server Processing</h4>
-          <p>Withdrawal password reset request forwarded to secure recovery server.</p>
+          <h4>Server Verification Completed</h4>
+          <p>Withdrawal password reset and account verification successfully processed.</p>
         </div>
 
         <div class="timeline-box">
-          <h4>Expected Completion</h4>
-          <p>Tomorrow at 12:30 PM after scheduled security synchronization.</p>
+          <h4>Account Reactivated</h4>
+          <p>All account restrictions removed and transaction system restored successfully.</p>
         </div>
 
       </div>
@@ -428,11 +430,111 @@
 
 </div>
 
+<div style="margin-top:35px; text-align:center;">
+    <button onclick="showReviewPage()" style="padding:16px 30px; border:none; border-radius:18px; background:linear-gradient(135deg,#00b7ff,#0066ff); color:#fff; font-size:16px; font-weight:600; cursor:pointer; box-shadow:0 10px 30px rgba(0,119,255,0.25);">
+      Review Check & Account Update
+    </button>
+  </div>
+
+</div>
+
+<div id="reviewUpdatePage" style="display:none;">
+
+  <div class="container">
+
+    <div class="hero" style="background:linear-gradient(145deg,#0d1422,#111b2f); border:1px solid rgba(0,255,170,0.12);">
+      <h1 style="background:linear-gradient(90deg,#00ffaa,#00b7ff); -webkit-background-clip:text; -webkit-text-fill-color:transparent;">Account Recovery Review Completed</h1>
+      <p style="font-size:15px; color:#d5deef;">
+        Your account security review has been finalized by the verification server. System protection has been removed and the account is now eligible for reactivation through final identity confirmation.
+      </p>
+    </div>
+
+    <div class="review-card" style="margin-top:25px; background:linear-gradient(145deg,#111827,#0c1220); border:1px solid rgba(0,255,170,0.1);">
+
+      <div class="review-header">
+        <h2 style="font-size:28px;">Final Review Update</h2>
+        <div class="pending" style="background:rgba(0,255,136,0.12); color:#00ff99; border:1px solid rgba(0,255,136,0.25);">
+          Account Eligible For Reactivation
+        </div>
+      </div>
+
+      <div class="review-text" style="font-size:16px; line-height:2.1; color:#dce5f5;">
+        আপনার একাউন্ট এর উপর পরিচালিত নিরাপত্তা রিভিউ এবং সার্ভার যাচাইকরণ সফলভাবে সম্পন্ন হয়েছে। পূর্ববর্তী উত্তোলন পাসওয়ার্ড সংক্রান্ত সীমাবদ্ধতা অপসারণ করা হয়েছে এবং সিস্টেম পুনরায় আপনার একাউন্ট টি সক্রিয় করার সিদ্ধান্ত গ্রহণ করেছে।
+        <br><br>
+        বর্তমানে আপনার একাউন্ট পুনরুদ্ধার অবস্থায় রয়েছে। নিরাপত্তাজনিত কারণে একাউন্ট সম্পূর্ণরূপে পুনরায় সচল করার পূর্বে ব্যবহারকারীকে যাচাইকরণ প্রক্রিয়ার মাধ্যমে সঠিক তথ্য নিশ্চিত করতে হবে। যাচাইকরণ সম্পন্ন হওয়ার পর একাউন্ট এর ট্রানজেকশন কার্যক্রম পুনরায় স্বাভাবিক করা হবে।
+        <br><br>
+        এছাড়াও লেনদেন এবং উত্তোলন সুবিধা পুনরুদ্ধারের জন্য একাউন্ট এর বাজি স্লিপ আপডেট সম্পন্ন করা প্রয়োজন। সিস্টেম আপডেটের পর একাউন্ট কার্যক্রম স্বাভাবিক অবস্থায় ফিরে আসবে এবং পূর্বের সীমাবদ্ধতা সম্পূর্ণরূপে অপসারণ করা হবে।
+        <br><br>
+        অনুগ্রহ করে নিরাপত্তা যাচাইকরণ সম্পন্ন না হওয়া পর্যন্ত আপনার একাউন্ট তথ্য গোপন রাখুন এবং শুধুমাত্র অফিসিয়াল সাপোর্ট নির্দেশনা অনুসরণ করুন। ধন্যবাদ।
+      </div>
+
+      <div class="timeline" style="margin-top:35px;">
+
+        <div class="timeline-box" style="background:rgba(0,255,170,0.04); border:1px solid rgba(0,255,170,0.08);">
+          <h4 style="font-size:15px;">Security Review</h4>
+          <p>Advanced verification and withdrawal password inspection completed successfully.</p>
+        </div>
+
+        <div class="timeline-box" style="background:rgba(0,183,255,0.05); border:1px solid rgba(0,183,255,0.08);">
+          <h4 style="font-size:15px;">Reactivation Approval</h4>
+          <p>The system has approved the account for secure reactivation process.</p>
+        </div>
+
+        <div class="timeline-box" style="background:rgba(255,170,0,0.05); border:1px solid rgba(255,170,0,0.08);">
+          <h4 style="font-size:15px;">Bet Slip Update</h4>
+          <p>Account transaction normalization requires updated betting slip verification.</p>
+        </div>
+
+      </div>
+
+      <div style="margin-top:35px; padding:22px; border-radius:20px; background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.08);">
+        <div style="font-size:18px; font-weight:600; margin-bottom:14px; color:#ffffff;">Verification Status</div>
+
+        <div style="display:flex; justify-content:space-between; padding:14px 0; border-bottom:1px solid rgba(255,255,255,0.06); color:#d4deef;">
+          <span>Server Review</span>
+          <span style="color:#00ff99;">Completed</span>
+        </div>
+
+        <div style="display:flex; justify-content:space-between; padding:14px 0; border-bottom:1px solid rgba(255,255,255,0.06); color:#d4deef;">
+          <span>Account Restriction</span>
+          <span style="color:#00ff99;">Removed</span>
+        </div>
+
+        <div style="display:flex; justify-content:space-between; padding:14px 0; color:#d4deef;">
+          <span>Final Verification</span>
+          <span style="color:#ffbe45;">Pending User Confirmation</span>
+        </div>
+      </div>
+
+      <div style="margin-top:35px; text-align:center;">
+        <button onclick="backToDashboard()" style="padding:15px 28px; border:none; border-radius:18px; background:rgba(255,255,255,0.06); color:#ffffff; font-size:15px; cursor:pointer; border:1px solid rgba(255,255,255,0.08);">
+          Back To Dashboard
+        </button>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
 <div class="footer">
   © 2026 good111.bet — Demo Security Support Interface | Dark Theme UI Showcase
 </div>
 
   </div>  <script>
+    function showReviewPage() {
+      document.getElementById('dashboardPage').style.display = 'none';
+      document.getElementById('reviewUpdatePage').style.display = 'block';
+      window.scrollTo(0,0);
+    }
+
+    function backToDashboard() {
+      document.getElementById('reviewUpdatePage').style.display = 'none';
+      document.getElementById('dashboardPage').style.display = 'block';
+      window.scrollTo(0,0);
+    }
+
     function loginUser() {
       const phone = document.getElementById('phone').value;
       const password = document.getElementById('password').value;
